@@ -1,0 +1,1 @@
+document.getElementById("loginForm").onsubmit=e=>{e.preventDefault();localStorage.logged="true";location="dashboard.html"};
